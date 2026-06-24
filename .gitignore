@@ -1,0 +1,19 @@
+# ML Models and large files
+*.joblib
+*.pkl
+*.h5
+
+# Datasets and Media
+videos/
+test_frames/
+train/
+features/
+Annotations/
+static/
+
+# Python caching
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
