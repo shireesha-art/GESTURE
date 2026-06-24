@@ -1,15 +1,23 @@
+# ==============================================================================
+# DATASET & LARGE FILES NOTE:
+# The following files and directories contain large media assets (videos, 
+# extracted image frames, numpy features, and ML model binaries) which are 
+# excluded from Git. This keeps the repository lightweight and avoids pushing 
+# files exceeding GitHub's 100MB file limit.
+# ==============================================================================
+
 # ML Models and large files
 *.joblib
 *.pkl
 *.h5
 
 # Datasets and Media
-videos/
-test_frames/
-train/
-features/
-Annotations/
-static/
+videos/          # Original MP4 videos
+test_frames/     # Extracted test video frames
+train/           # Extracted training video frames
+features/        # Extracted NumPy features (.npy)
+Annotations/     # Annotation files
+static/          # Static files directory (including static/frames/)
 
 # Python caching
 __pycache__/
